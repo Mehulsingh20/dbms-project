@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse and shop the Everyday Market catalog.">
+  <title>Everyday Market</title>
+  <link rel="stylesheet" href="/store.css">
+  <script type="module" src="/store.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a href="#home" class="brand" aria-label="Everyday Market home">
+        <span class="brand-mark" aria-hidden="true">e</span><span>everyday<span class="brand-end">market</span></span>
+      </a>
+      <form id="search" class="search" role="search">
+        <label class="sr-only" for="query">Search products</label>
+        <input id="query" name="query" type="search" placeholder="Search products, categories and more">
+        <button type="submit" aria-label="Search"><span data-icon="search"></span></button>
+      </form>
+      <nav id="account" class="account" aria-label="Account and cart"></nav>
+    </div>
+  </header>
+  <nav class="categories" aria-label="Shop categories"><div id="categories" class="wrap category-inner"></div></nav>
+  <main id="main" class="wrap" tabindex="-1"><p class="notice">Loading the store…</p></main>
+  <footer class="footer"><div class="wrap"><a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">e</span> everyday market</a><span>Desktop storefront · Demo checkout</span></div></footer>
+  <dialog id="dialog"></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

@@ -1,0 +1,4 @@
+__pycache__/
+storefront/build/
+storefront/node_modules/
+uploads/
